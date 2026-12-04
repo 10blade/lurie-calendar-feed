@@ -24,32 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:996cdd45-9eac-55ee-98af-5910a78703c2@lurie-calendar-feed.github.io
-DTSTAMP:20261203T165001Z
-LAST-MODIFIED:20261203T165001Z
-SEQUENCE:3
-STATUS:CANCELLED
-DTSTART;TZID=America/Chicago:20261203T100000
-DTEND;TZID=America/Chicago:20261203T110000
-SUMMARY:Lurie Biochemistry & Molecular Genetics (BMG): Cancer Evolution and
-  Tumor Microenvironment: Insights from Multi-Omic Analysis of Advanced Hum
- an Organoid Models
-DESCRIPTION:Cancer Evolution and Tumor Microenvironment: Insights from Mult
- i-Omic Analysis of Advanced Human Organoid Models\n\nSeries: Biochemistry 
- & Molecular Genetics (BMG)\nSpeaker: De-Chen Lin\, PhD\, University of Sou
- thern California\nTopic: Cancer Evolution and Tumor Microenvironment: Insi
- ghts from Multi-Omic Analysis of Advanced Human Organoid Models\nSource: h
- ttps://planitpurple.northwestern.edu/event/647666\nScraped: 2026-12-02T12:
- 38:24.071216+00:00\nSource URL: https://planitpurple.northwestern.edu/even
- t/647666\nScraped at: 2026-12-02T12:38:24.071216+00:00
-LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
- icago\, Baldwin Auditorium
-URL:https://planitpurple.northwestern.edu/event/647666
-END:VEVENT
-BEGIN:VEVENT
 UID:c4cabaa4-6745-5dcd-ab0e-6d24530be26e@lurie-calendar-feed.github.io
-DTSTAMP:20261203T165001Z
-LAST-MODIFIED:20261203T165001Z
+DTSTAMP:20261204T220925Z
+LAST-MODIFIED:20261204T220925Z
 SEQUENCE:0
 STATUS:CONFIRMED
 DTSTART;TZID=America/Chicago:20261207T120000
@@ -60,19 +37,19 @@ DESCRIPTION:ASH Preview\n\nSeries: Translational Research in Malignancies (
  orthwestern University Feinberg School of Medicine\nTopic: ASH Preview\nSo
  urce: https://lcc.northwestern.edu/mail/2026/flyers/2026-12-07-TRIM-ASH.pd
  f\nPDF: https://lcc.northwestern.edu/mail/2026/flyers/2026-12-07-TRIM-ASH.
- pdf\nScraped: 2026-12-03T16:50:01.827792+00:00\nSource URL: https://lcc.no
+ pdf\nScraped: 2026-12-04T22:09:25.877753+00:00\nSource URL: https://lcc.no
  rthwestern.edu/mail/2026/flyers/2026-12-07-TRIM-ASH.pdf\nPDF URL: https://
  lcc.northwestern.edu/mail/2026/flyers/2026-12-07-TRIM-ASH.pdf\nPDF SHA256:
   2feb7b04be48c83654dfef4cdecef93d251663b13802a3283fa81002a2a837c6\nScraped
-  at: 2026-12-03T16:50:01.827792+00:00
+  at: 2026-12-04T22:09:25.877753+00:00
 LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
  icago\, Baldwin Auditorium
 URL:https://lcc.northwestern.edu/mail/2026/flyers/2026-12-07-TRIM-ASH.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:594cc405-aeb0-5db2-b7d8-89cd6fabe1c5@lurie-calendar-feed.github.io
-DTSTAMP:20261203T165001Z
-LAST-MODIFIED:20261203T165001Z
+DTSTAMP:20261204T220925Z
+LAST-MODIFIED:20261204T220925Z
 SEQUENCE:0
 STATUS:CONFIRMED
 DTSTART;TZID=America/Chicago:20261207T130000
@@ -85,19 +62,19 @@ DESCRIPTION:The Proteomics Core: Mass Spectrometry Capabilities at Northwes
  rg School of Medicine\nTopic: The Proteomics Core: Mass Spectrometry Capab
  ilities at Northwestern University\nSource: https://lcc.northwestern.edu/m
  ail/2026/flyers/2026-12-07-Core.pdf\nPDF: https://lcc.northwestern.edu/mai
- l/2026/flyers/2026-12-07-Core.pdf\nScraped: 2026-12-03T16:50:01.827792+00:
+ l/2026/flyers/2026-12-07-Core.pdf\nScraped: 2026-12-04T22:09:25.877753+00:
  00\nSource URL: https://lcc.northwestern.edu/mail/2026/flyers/2026-12-07-C
  ore.pdf\nPDF URL: https://lcc.northwestern.edu/mail/2026/flyers/2026-12-07
  -Core.pdf\nPDF SHA256: 67a6bd6b1d247e533bf37e9629c1ff878ba80bfdb7fb31fe38e
- abcbf380108ff\nScraped at: 2026-12-03T16:50:01.827792+00:00
+ abcbf380108ff\nScraped at: 2026-12-04T22:09:25.877753+00:00
 LOCATION:Simpson Querrey Biomedical Research Center\, 303 E. Superior St.\,
   Chicago\, SQBRC Auditorium
 URL:https://lcc.northwestern.edu/mail/2026/flyers/2026-12-07-Core.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:ebe09a12-0d76-50ee-8683-6402249c1b34@lurie-calendar-feed.github.io
-DTSTAMP:20261203T165001Z
-LAST-MODIFIED:20261203T165001Z
+DTSTAMP:20261204T220925Z
+LAST-MODIFIED:20261204T220925Z
 SEQUENCE:0
 STATUS:CONFIRMED
 DTSTART;TZID=America/Chicago:20261208T110000
@@ -111,11 +88,11 @@ DESCRIPTION:Hot Dogs: What the Cold War Beagle Studies Continue to Teach Us
  nue to Teach Us About Internal Radiation\nSource: https://lcc.northwestern
  .edu/mail/2026/flyers/2026-12-08-BR-Woloschak.pdf\nPDF: https://lcc.northw
  estern.edu/mail/2026/flyers/2026-12-08-BR-Woloschak.pdf\nScraped: 2026-12-
- 03T16:50:01.827792+00:00\nSource URL: https://lcc.northwestern.edu/mail/20
+ 04T22:09:25.877753+00:00\nSource URL: https://lcc.northwestern.edu/mail/20
  26/flyers/2026-12-08-BR-Woloschak.pdf\nPDF URL: https://lcc.northwestern.e
  du/mail/2026/flyers/2026-12-08-BR-Woloschak.pdf\nPDF SHA256: 81dad8fedebe8
  a2a4e8d82568cadb868fe06a52ebe94321580e81466caf576ba\nScraped at: 2026-12-0
- 3T16:50:01.827792+00:00
+ 4T22:09:25.877753+00:00
 LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
  icago\, Searle Seminar Room\, 1st Floor
 URL:https://lcc.northwestern.edu/mail/2026/flyers/2026-12-08-BR-Woloschak.p
@@ -123,9 +100,9 @@ URL:https://lcc.northwestern.edu/mail/2026/flyers/2026-12-08-BR-Woloschak.p
 END:VEVENT
 BEGIN:VEVENT
 UID:b31ca295-4ebf-5bc2-9747-ca10e5d8a769@lurie-calendar-feed.github.io
-DTSTAMP:20261203T165001Z
-LAST-MODIFIED:20261203T165001Z
-SEQUENCE:0
+DTSTAMP:20261204T220925Z
+LAST-MODIFIED:20261204T220925Z
+SEQUENCE:1
 STATUS:CONFIRMED
 DTSTART;TZID=America/Chicago:20261208T120000
 DTEND;TZID=America/Chicago:20261208T130000
@@ -135,24 +112,74 @@ SUMMARY:Lurie Cancer Control & Survivorship Program and the Cancer Survivor
 DESCRIPTION:From Diagnosis To Thriving: The Role of Physical Activity in Ca
  ncer Survivorship\n\nSeries: Cancer Control & Survivorship Program and the
   Cancer Survivorship Institute Speaker Series\nSpeaker: Whitney Morelli\, 
- PhD\, Northwestern University Feinberg School of Medicine\nTopic: From Dia
- gnosis To Thriving: The Role of Physical Activity in Cancer Survivorship\n
- Time note: the source lists only a start time\; the end time is an estimat
- e.\nSource: https://lcc.northwestern.edu/mail/2026/flyers/2026-12-08-CCS-M
- orelli.pdf\nPDF: https://lcc.northwestern.edu/mail/2026/flyers/2026-12-08-
- CCS-Morelli.pdf\nScraped: 2026-12-03T16:50:01.827792+00:00\nSource URL: ht
- tps://lcc.northwestern.edu/mail/2026/flyers/2026-12-08-CCS-Morelli.pdf\nPD
- F URL: https://lcc.northwestern.edu/mail/2026/flyers/2026-12-08-CCS-Morell
- i.pdf\nPDF SHA256: 96621d8c5150fa7f03d5b7779a7eb6f13d1f1811c7547e4324b22ee
- 83af3eeb8\nScraped at: 2026-12-03T16:50:01.827792+00:00
+ PhD\, Medical College of Wisconsin\nTopic: From Diagnosis To Thriving: The
+  Role of Physical Activity in Cancer Survivorship\nTime note: the source l
+ ists only a start time\; the end time is an estimate.\nSource: https://lcc
+ .northwestern.edu/mail/2026/flyers/2026-12-08-CCS-Morelli.pdf\nPDF: https:
+ //lcc.northwestern.edu/mail/2026/flyers/2026-12-08-CCS-Morelli.pdf\nScrape
+ d: 2026-12-04T22:09:25.877753+00:00\nSource URL: https://lcc.northwestern.
+ edu/mail/2026/flyers/2026-12-08-CCS-Morelli.pdf\nPDF URL: https://lcc.nort
+ hwestern.edu/mail/2026/flyers/2026-12-08-CCS-Morelli.pdf\nPDF SHA256: 9662
+ 1d8c5150fa7f03d5b7779a7eb6f13d1f1811c7547e4324b22ee83af3eeb8\nScraped at: 
+ 2026-12-04T22:09:25.877753+00:00
 LOCATION:Zoom Meeting
 URL:https://lcc.northwestern.edu/mail/2026/flyers/2026-12-08-CCS-Morelli.pd
  f
 END:VEVENT
 BEGIN:VEVENT
+UID:8866f215-82e8-5c7c-aba3-3bbed6afac7f@lurie-calendar-feed.github.io
+DTSTAMP:20261204T220925Z
+LAST-MODIFIED:20261204T220925Z
+SEQUENCE:0
+STATUS:CONFIRMED
+DTSTART;TZID=America/Chicago:20261210T100000
+DTEND;TZID=America/Chicago:20261210T110000
+SUMMARY:Lurie Biochemistry & Molecular Genetics (BMG): RNA Modifications (D
+ ys)regulate Gene Expression with Implications for Cancer Biology
+DESCRIPTION:RNA Modifications (Dys)regulate Gene Expression with Implicatio
+ ns for Cancer Biology\n\nSeries: Biochemistry & Molecular Genetics (BMG)\n
+ Speaker: Wendy Gilbert\, PhD\nTopic: RNA Modifications (Dys)regulate Gene 
+ Expression with Implications for Cancer Biology\nSource: https://lcc.north
+ western.edu/mail/2026/flyers/2026-12-10-BMG-Gilbert.pdf\nPDF: https://lcc.
+ northwestern.edu/mail/2026/flyers/2026-12-10-BMG-Gilbert.pdf\nScraped: 202
+ 6-12-04T22:09:25.877753+00:00\nSource URL: https://lcc.northwestern.edu/ma
+ il/2026/flyers/2026-12-10-BMG-Gilbert.pdf\nPDF URL: https://lcc.northweste
+ rn.edu/mail/2026/flyers/2026-12-10-BMG-Gilbert.pdf\nPDF SHA256: 38e945b878
+ c86c0be287065272161f87b01dddfaedcc3e392c48fc74bba3691a\nScraped at: 2026-1
+ 2-04T22:09:25.877753+00:00
+LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
+ icago\, Baldwin Auditorium
+URL:https://lcc.northwestern.edu/mail/2026/flyers/2026-12-10-BMG-Gilbert.pd
+ f
+END:VEVENT
+BEGIN:VEVENT
+UID:077474d1-4d3b-567f-803c-37f0726ae55e@lurie-calendar-feed.github.io
+DTSTAMP:20261204T220925Z
+LAST-MODIFIED:20261204T220925Z
+SEQUENCE:0
+STATUS:CONFIRMED
+DTSTART;TZID=America/Chicago:20261210T120000
+DTEND;TZID=America/Chicago:20261210T130000
+SUMMARY:Lurie Institute for Public Health & Medicine (IPHAM): Tobacco Treat
+ ment Across the Lifespan: Novel Products and a Need for Innovation
+DESCRIPTION:Tobacco Treatment Across the Lifespan: Novel Products and a Nee
+ d for Innovation\n\nSeries: Institute for Public Health & Medicine (IPHAM)
+ \nSpeaker: Emma Brett\, PhD\, University of Chicago\nTopic: Tobacco Treatm
+ ent Across the Lifespan: Novel Products and a Need for Innovation\nSource:
+  https://planitpurple.northwestern.edu/event/647670\nRegistration: https:/
+ /northwestern.zoom.us/webinar/register/WN_7tq77OmHQXqw4GPkyfHFvw\nScraped:
+  2026-12-04T22:09:25.877753+00:00\nSource URL: https://planitpurple.northw
+ estern.edu/event/647670\nRegistration URL: https://northwestern.zoom.us/we
+ binar/register/WN_7tq77OmHQXqw4GPkyfHFvw\nScraped at: 2026-12-04T22:09:25.
+ 877753+00:00
+LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
+ icago\, Baldwin Auditorium
+URL:https://planitpurple.northwestern.edu/event/647670
+END:VEVENT
+BEGIN:VEVENT
 UID:29ded00d-d46d-514d-acd5-545873b6ed8d@lurie-calendar-feed.github.io
-DTSTAMP:20261203T165001Z
-LAST-MODIFIED:20261203T165001Z
+DTSTAMP:20261204T220925Z
+LAST-MODIFIED:20261204T220925Z
 SEQUENCE:0
 STATUS:CONFIRMED
 DTSTART;TZID=America/Chicago:20261211T120000
@@ -165,12 +192,12 @@ DESCRIPTION:The Role of SLFN5 as a Key Immune Response Player in Pancreatic
  : The Role of SLFN5 as a Key Immune Response Player in Pancreatic Ductal A
  denocarcinoma (PDAC)\nSource: https://lcc.northwestern.edu/mail/2026/flyer
  s/2026-12-11-TEAM-Zannikou.pdf\nPDF: https://lcc.northwestern.edu/mail/202
- 6/flyers/2026-12-11-TEAM-Zannikou.pdf\nScraped: 2026-12-03T16:50:01.827792
+ 6/flyers/2026-12-11-TEAM-Zannikou.pdf\nScraped: 2026-12-04T22:09:25.877753
  +00:00\nSource URL: https://lcc.northwestern.edu/mail/2026/flyers/2026-12-
  11-TEAM-Zannikou.pdf\nPDF URL: https://lcc.northwestern.edu/mail/2026/flye
  rs/2026-12-11-TEAM-Zannikou.pdf\nPDF SHA256: 1a710db92ff5e5f3fff682092d965
- 6395ab88c0dbed711bc914fb436a5d33baf\nScraped at: 2026-12-03T16:50:01.82779
- 2+00:00
+ 6395ab88c0dbed711bc914fb436a5d33baf\nScraped at: 2026-12-04T22:09:25.87775
+ 3+00:00
 LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
  icago\, Searle Seminar Room
 URL:https://lcc.northwestern.edu/mail/2026/flyers/2026-12-11-TEAM-Zannikou.
@@ -178,8 +205,8 @@ URL:https://lcc.northwestern.edu/mail/2026/flyers/2026-12-11-TEAM-Zannikou.
 END:VEVENT
 BEGIN:VEVENT
 UID:ea1bf590-63b4-5f26-b57d-263bfc1f8ce4@lurie-calendar-feed.github.io
-DTSTAMP:20261203T165001Z
-LAST-MODIFIED:20261203T165001Z
+DTSTAMP:20261204T220925Z
+LAST-MODIFIED:20261204T220925Z
 SEQUENCE:0
 STATUS:CONFIRMED
 DTSTART;TZID=America/Chicago:20261214T120000
@@ -190,19 +217,43 @@ DESCRIPTION:Current Progress in RCC and Ongoing Research\n\nSeries: Lurie C
  \, MPH\, Northwestern University Feinberg School of Medicine\nTopic: Curre
  nt Progress in RCC and Ongoing Research\nSource: https://lcc.northwestern.
  edu/mail/2026/flyers/2026-12-14-GR-Liu.pdf\nPDF: https://lcc.northwestern.
- edu/mail/2026/flyers/2026-12-14-GR-Liu.pdf\nScraped: 2026-12-03T16:50:01.8
- 27792+00:00\nSource URL: https://lcc.northwestern.edu/mail/2026/flyers/202
+ edu/mail/2026/flyers/2026-12-14-GR-Liu.pdf\nScraped: 2026-12-04T22:09:25.8
+ 77753+00:00\nSource URL: https://lcc.northwestern.edu/mail/2026/flyers/202
  6-12-14-GR-Liu.pdf\nPDF URL: https://lcc.northwestern.edu/mail/2026/flyers
  /2026-12-14-GR-Liu.pdf\nPDF SHA256: 2180252195e8b14c0bfe542cc666cd20a2376d
- 819a08005b4878e1474f9dc06d\nScraped at: 2026-12-03T16:50:01.827792+00:00
+ 819a08005b4878e1474f9dc06d\nScraped at: 2026-12-04T22:09:25.877753+00:00
 LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
  icago\, Baldwin Auditorium
 URL:https://lcc.northwestern.edu/mail/2026/flyers/2026-12-14-GR-Liu.pdf
 END:VEVENT
 BEGIN:VEVENT
+UID:6d2e9637-ac8c-5ec8-8070-45af38c273fe@lurie-calendar-feed.github.io
+DTSTAMP:20261204T220925Z
+LAST-MODIFIED:20261204T220925Z
+SEQUENCE:0
+STATUS:CONFIRMED
+DTSTART;TZID=America/Chicago:20261217T120000
+DTEND;TZID=America/Chicago:20261217T130000
+SUMMARY:Lurie Institute for Public Health & Medicine (IPHAM): How Should We
+  Talk About Disability in the Care of Chronic Conditions?
+DESCRIPTION:How Should We Talk About Disability in the Care of Chronic Cond
+ itions?\n\nSeries: Institute for Public Health & Medicine (IPHAM)\nSpeaker
+ : Amy McArthur\, PhD\, OTR/L\, Northwestern University Feinberg School of 
+ Medicine\nTopic: How Should We Talk About Disability in the Care of Chroni
+ c Conditions?\nSource: https://planitpurple.northwestern.edu/event/649027\
+ nRegistration: https://northwestern.zoom.us/webinar/register/WN_TG2fXolqSv
+ G2N6kT6ziYMA\nScraped: 2026-12-04T22:09:25.877753+00:00\nSource URL: https
+ ://planitpurple.northwestern.edu/event/649027\nRegistration URL: https://n
+ orthwestern.zoom.us/webinar/register/WN_TG2fXolqSvG2N6kT6ziYMA\nScraped at
+ : 2026-12-04T22:09:25.877753+00:00
+LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
+ icago\, Baldwin Auditorium
+URL:https://planitpurple.northwestern.edu/event/649027
+END:VEVENT
+BEGIN:VEVENT
 UID:527e5f0c-88d7-56ad-be11-f8cd6dab9266@lurie-calendar-feed.github.io
-DTSTAMP:20261203T165001Z
-LAST-MODIFIED:20261203T165001Z
+DTSTAMP:20261204T220925Z
+LAST-MODIFIED:20261204T220925Z
 SEQUENCE:0
 STATUS:CONFIRMED
 DTSTART;TZID=America/Chicago:20270129T083000
@@ -214,12 +265,12 @@ DESCRIPTION:Lurie Cancer Center Clinical Research Course\n\nSeries: Unknown
  estern.edu/events/professional/research/index.html\nPDF: https://lcc.north
  western.edu/mail/2027/flyers/2027-01-29-crc-agenda.pdf\nRegistration: http
  s://lcc.northwestern.edu/registrations2/clinicalresearch2027\nScraped: 202
- 6-12-03T16:50:01.827792+00:00\nSource URL: https://www.cancer.northwestern
+ 6-12-04T22:09:25.877753+00:00\nSource URL: https://www.cancer.northwestern
  .edu/events/professional/research/index.html\nPDF URL: https://lcc.northwe
  stern.edu/mail/2027/flyers/2027-01-29-crc-agenda.pdf\nPDF SHA256: 01adaa86
  39f4d9cb2b6562210083f01729ab0a4c7e26612c45e0842df26a02f9\nRegistration URL
  : https://lcc.northwestern.edu/registrations2/clinicalresearch2027\nScrape
- d at: 2026-12-03T16:50:01.827792+00:00
+ d at: 2026-12-04T22:09:25.877753+00:00
 LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
  icago\, Baldwin Auditorium
 URL:https://www.cancer.northwestern.edu/events/professional/research/index.
