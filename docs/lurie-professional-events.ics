@@ -24,36 +24,9 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:29ded00d-d46d-514d-acd5-545873b6ed8d@lurie-calendar-feed.github.io
-DTSTAMP:20261211T071631Z
-LAST-MODIFIED:20261211T071631Z
-SEQUENCE:0
-STATUS:CONFIRMED
-DTSTART;TZID=America/Chicago:20261211T120000
-DTEND;TZID=America/Chicago:20261211T130000
-SUMMARY:Lurie Seminar: Markella Zannikou\, PhD - The Role of SLFN5 as a Key
-  Immune Response Player in Pancreatic Ductal Adenocarcinoma (PDAC)
-DESCRIPTION:The Role of SLFN5 as a Key Immune Response Player in Pancreatic
-  Ductal Adenocarcinoma (PDAC)\n\nSeries: TEAM Seminar\nSpeaker: Markella Z
- annikou\, PhD\, Northwestern University Feinberg School of Medicine\nTopic
- : The Role of SLFN5 as a Key Immune Response Player in Pancreatic Ductal A
- denocarcinoma (PDAC)\nSource: https://lcc.northwestern.edu/mail/2026/flyer
- s/2026-12-11-TEAM-Zannikou.pdf\nPDF: https://lcc.northwestern.edu/mail/202
- 6/flyers/2026-12-11-TEAM-Zannikou.pdf\nScraped: 2026-12-11T07:16:31.373692
- +00:00\nSource URL: https://lcc.northwestern.edu/mail/2026/flyers/2026-12-
- 11-TEAM-Zannikou.pdf\nPDF URL: https://lcc.northwestern.edu/mail/2026/flye
- rs/2026-12-11-TEAM-Zannikou.pdf\nPDF SHA256: 1a710db92ff5e5f3fff682092d965
- 6395ab88c0dbed711bc914fb436a5d33baf\nScraped at: 2026-12-11T07:16:31.37369
- 2+00:00
-LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
- icago\, Searle Seminar Room
-URL:https://lcc.northwestern.edu/mail/2026/flyers/2026-12-11-TEAM-Zannikou.
- pdf
-END:VEVENT
-BEGIN:VEVENT
 UID:ea1bf590-63b4-5f26-b57d-263bfc1f8ce4@lurie-calendar-feed.github.io
-DTSTAMP:20261211T071631Z
-LAST-MODIFIED:20261211T071631Z
+DTSTAMP:20261212T071300Z
+LAST-MODIFIED:20261212T071300Z
 SEQUENCE:0
 STATUS:CONFIRMED
 DTSTART;TZID=America/Chicago:20261214T120000
@@ -64,19 +37,19 @@ DESCRIPTION:Current Progress in RCC and Ongoing Research\n\nSeries: Lurie C
  \, MPH\, Northwestern University Feinberg School of Medicine\nTopic: Curre
  nt Progress in RCC and Ongoing Research\nSource: https://lcc.northwestern.
  edu/mail/2026/flyers/2026-12-14-GR-Liu.pdf\nPDF: https://lcc.northwestern.
- edu/mail/2026/flyers/2026-12-14-GR-Liu.pdf\nScraped: 2026-12-11T07:16:31.3
- 73692+00:00\nSource URL: https://lcc.northwestern.edu/mail/2026/flyers/202
+ edu/mail/2026/flyers/2026-12-14-GR-Liu.pdf\nScraped: 2026-12-12T07:13:00.7
+ 48925+00:00\nSource URL: https://lcc.northwestern.edu/mail/2026/flyers/202
  6-12-14-GR-Liu.pdf\nPDF URL: https://lcc.northwestern.edu/mail/2026/flyers
  /2026-12-14-GR-Liu.pdf\nPDF SHA256: 2180252195e8b14c0bfe542cc666cd20a2376d
- 819a08005b4878e1474f9dc06d\nScraped at: 2026-12-11T07:16:31.373692+00:00
+ 819a08005b4878e1474f9dc06d\nScraped at: 2026-12-12T07:13:00.748925+00:00
 LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
  icago\, Baldwin Auditorium
 URL:https://lcc.northwestern.edu/mail/2026/flyers/2026-12-14-GR-Liu.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:80d18283-8d98-5921-b91b-2f60c720f02f@lurie-calendar-feed.github.io
-DTSTAMP:20261211T071631Z
-LAST-MODIFIED:20261211T071631Z
+DTSTAMP:20261212T071300Z
+LAST-MODIFIED:20261212T071300Z
 SEQUENCE:0
 STATUS:CONFIRMED
 DTSTART;TZID=America/Chicago:20261214T150000
@@ -89,11 +62,11 @@ DESCRIPTION:Chemical Proteomic Discovery of a Molecular Glue that Regulates
  iscovery of a Molecular Glue that Regulates Non-Coding RNA Processing\nSou
  rce: https://lcc.northwestern.edu/mail/2026/flyers/2012-12-14-Pharmacology
  -Li.pdf\nPDF: https://lcc.northwestern.edu/mail/2026/flyers/2012-12-14-Pha
- rmacology-Li.pdf\nScraped: 2026-12-11T07:16:31.373692+00:00\nSource URL: h
+ rmacology-Li.pdf\nScraped: 2026-12-12T07:13:00.748925+00:00\nSource URL: h
  ttps://lcc.northwestern.edu/mail/2026/flyers/2012-12-14-Pharmacology-Li.pd
  f\nPDF URL: https://lcc.northwestern.edu/mail/2026/flyers/2012-12-14-Pharm
  acology-Li.pdf\nPDF SHA256: 98bd24ebaa33321bfb71ce775773d46df786c24c01da4d
- ab2a91df2dd570bfe1\nScraped at: 2026-12-11T07:16:31.373692+00:00
+ ab2a91df2dd570bfe1\nScraped at: 2026-12-12T07:13:00.748925+00:00
 LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
  icago\, Searle
 URL:https://lcc.northwestern.edu/mail/2026/flyers/2012-12-14-Pharmacology-L
@@ -101,8 +74,8 @@ URL:https://lcc.northwestern.edu/mail/2026/flyers/2012-12-14-Pharmacology-L
 END:VEVENT
 BEGIN:VEVENT
 UID:d500c53b-bc66-5abd-ab9e-4ed484060f95@lurie-calendar-feed.github.io
-DTSTAMP:20261211T071631Z
-LAST-MODIFIED:20261211T071631Z
+DTSTAMP:20261212T071300Z
+LAST-MODIFIED:20261212T071300Z
 SEQUENCE:0
 STATUS:CONFIRMED
 DTSTART;TZID=America/Chicago:20261217T100000
@@ -113,16 +86,16 @@ DESCRIPTION:Squamous Cell Lung Carcinoma and Novel Therapeutic Strategies\n
  \nSeries: Biochemistry & Molecular Genetics (BMG)\nSpeaker: Kwok-Kin Wong\
  , MD\, PhD\nTopic: Squamous Cell Lung Carcinoma and Novel Therapeutic Stra
  tegies\nSource: https://planitpurple.northwestern.edu/event/648047\nScrape
- d: 2026-12-11T07:16:31.373692+00:00\nSource URL: https://planitpurple.nort
- hwestern.edu/event/648047\nScraped at: 2026-12-11T07:16:31.373692+00:00
+ d: 2026-12-12T07:13:00.748925+00:00\nSource URL: https://planitpurple.nort
+ hwestern.edu/event/648047\nScraped at: 2026-12-12T07:13:00.748925+00:00
 LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
  icago\, Baldwin Auditorium
 URL:https://planitpurple.northwestern.edu/event/648047
 END:VEVENT
 BEGIN:VEVENT
 UID:6d2e9637-ac8c-5ec8-8070-45af38c273fe@lurie-calendar-feed.github.io
-DTSTAMP:20261211T071631Z
-LAST-MODIFIED:20261211T071631Z
+DTSTAMP:20261212T071300Z
+LAST-MODIFIED:20261212T071300Z
 SEQUENCE:0
 STATUS:CONFIRMED
 DTSTART;TZID=America/Chicago:20261217T120000
@@ -135,18 +108,18 @@ DESCRIPTION:How Should We Talk About Disability in the Care of Chronic Cond
  Medicine\nTopic: How Should We Talk About Disability in the Care of Chroni
  c Conditions?\nSource: https://planitpurple.northwestern.edu/event/649027\
  nRegistration: https://northwestern.zoom.us/webinar/register/WN_TG2fXolqSv
- G2N6kT6ziYMA\nScraped: 2026-12-11T07:16:31.373692+00:00\nSource URL: https
+ G2N6kT6ziYMA\nScraped: 2026-12-12T07:13:00.748925+00:00\nSource URL: https
  ://planitpurple.northwestern.edu/event/649027\nRegistration URL: https://n
  orthwestern.zoom.us/webinar/register/WN_TG2fXolqSvG2N6kT6ziYMA\nScraped at
- : 2026-12-11T07:16:31.373692+00:00
+ : 2026-12-12T07:13:00.748925+00:00
 LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
  icago\, Baldwin Auditorium
 URL:https://planitpurple.northwestern.edu/event/649027
 END:VEVENT
 BEGIN:VEVENT
 UID:2fc31409-d065-5161-828c-8e5883251ed8@lurie-calendar-feed.github.io
-DTSTAMP:20261211T071631Z
-LAST-MODIFIED:20261211T071631Z
+DTSTAMP:20261212T071300Z
+LAST-MODIFIED:20261212T071300Z
 SEQUENCE:0
 STATUS:CONFIRMED
 DTSTART;TZID=America/Chicago:20270113T130000
@@ -159,17 +132,17 @@ DESCRIPTION:Self-Sampling for HPV Detection and Cervical Cancer Prevention
  ic: Self-Sampling for HPV Detection and Cervical Cancer Prevention Around 
  the World\nSource: https://planitpurple.northwestern.edu/event/648882\nReg
  istration: https://northwestern.zoom.us/webinar/register/WN_uQi35SrlQn-nv1
- hfhVZmZw\nScraped: 2026-12-11T07:16:31.373692+00:00\nSource URL: https://p
+ hfhVZmZw\nScraped: 2026-12-12T07:13:00.748925+00:00\nSource URL: https://p
  lanitpurple.northwestern.edu/event/648882\nRegistration URL: https://north
  western.zoom.us/webinar/register/WN_uQi35SrlQn-nv1hfhVZmZw\nScraped at: 20
- 26-12-11T07:16:31.373692+00:00
+ 26-12-12T07:13:00.748925+00:00
 LOCATION:webcast
 URL:https://planitpurple.northwestern.edu/event/648882
 END:VEVENT
 BEGIN:VEVENT
 UID:527e5f0c-88d7-56ad-be11-f8cd6dab9266@lurie-calendar-feed.github.io
-DTSTAMP:20261211T071631Z
-LAST-MODIFIED:20261211T071631Z
+DTSTAMP:20261212T071300Z
+LAST-MODIFIED:20261212T071300Z
 SEQUENCE:0
 STATUS:CONFIRMED
 DTSTART;TZID=America/Chicago:20270129T083000
@@ -181,15 +154,40 @@ DESCRIPTION:Lurie Cancer Center Clinical Research Course\n\nSeries: Unknown
  estern.edu/events/professional/research/index.html\nPDF: https://lcc.north
  western.edu/mail/2027/flyers/2027-01-29-crc-agenda.pdf\nRegistration: http
  s://lcc.northwestern.edu/registrations2/clinicalresearch2027\nScraped: 202
- 6-12-11T07:16:31.373692+00:00\nSource URL: https://www.cancer.northwestern
+ 6-12-12T07:13:00.748925+00:00\nSource URL: https://www.cancer.northwestern
  .edu/events/professional/research/index.html\nPDF URL: https://lcc.northwe
  stern.edu/mail/2027/flyers/2027-01-29-crc-agenda.pdf\nPDF SHA256: 01adaa86
  39f4d9cb2b6562210083f01729ab0a4c7e26612c45e0842df26a02f9\nRegistration URL
  : https://lcc.northwestern.edu/registrations2/clinicalresearch2027\nScrape
- d at: 2026-12-11T07:16:31.373692+00:00
+ d at: 2026-12-12T07:13:00.748925+00:00
 LOCATION:Robert H. Lurie Medical Research Center\, 303 E. Superior St.\, Ch
  icago\, Baldwin Auditorium
 URL:https://www.cancer.northwestern.edu/events/professional/research/index.
  html
+END:VEVENT
+BEGIN:VEVENT
+UID:01e47320-0d25-5fca-a0da-f68afacfa596@lurie-calendar-feed.github.io
+DTSTAMP:20261212T071300Z
+LAST-MODIFIED:20261212T071300Z
+SEQUENCE:0
+STATUS:CONFIRMED
+DTSTART;TZID=America/Chicago:20270310T083000
+DTEND;TZID=America/Chicago:20270310T154500
+SUMMARY:Lurie: Adolescent and Young Adult (AYA) Cancer Symposium
+DESCRIPTION:Adolescent and Young Adult (AYA) Cancer Symposium\n\nSeries: Lu
+ rie Cancer Center\nSpeaker: Chairs: Stacy Sanford\, PhD and Brynn Fowler\,
+  MPH\nTopic: Adolescent and Young Adult (AYA) Cancer Symposium\nSource: ht
+ tps://www.cancer.northwestern.edu/events/professional/AYA/index.html\nPDF:
+  https://www.cancer.northwestern.edu/docs/event-docs/2027/aya2027-agenda.p
+ df\nRegistration: https://lcc.northwestern.edu/registrations/aya/\nScraped
+ : 2026-12-12T07:13:00.748925+00:00\nSource URL: https://www.cancer.northwe
+ stern.edu/events/professional/AYA/index.html\nPDF URL: https://www.cancer.
+ northwestern.edu/docs/event-docs/2027/aya2027-agenda.pdf\nPDF SHA256: 4102
+ 0f8c1d28d3e724da586850fe327bbbe991528ada7e099030173ccc3bce77\nRegistration
+  URL: https://lcc.northwestern.edu/registrations/aya/\nScraped at: 2026-12
+ -12T07:13:00.748925+00:00
+LOCATION:Simpson Querrey Biomedical Research Center\, 303 E. Superior St.\,
+  Chicago\, SQBRC Auditorium
+URL:https://www.cancer.northwestern.edu/events/professional/AYA/index.html
 END:VEVENT
 END:VCALENDAR
