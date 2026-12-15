@@ -1,7 +1,7 @@
 # Lurie calendar scraper run
 
-- Run time: 2026-12-12T07:13:00.748925+00:00
-- Discovered event links: 24
-- Published events: 7
+- Run time: 2026-12-15T11:39:57.932975+00:00
+- Discovered event links: 26
+- Published events: 8
 - Review required: 2
-- Skipped as out-of-scope/out-of-window: 15
+- Skipped as out-of-scope/out-of-window: 16
